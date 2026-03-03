@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=di, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            height: 300px;
+            width: 300px;
+            border: 10px solid white;
+            background-color: black;
+            margin:100px;
+        }
+        #box:hover{
+            transform: rotate(90deg) scale(0.5)  translate(50px);
+            /* transition-duration: 100s; */
+            transition-property: width;
+            transition-property: height;
+            border-radius: 50%;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+</body>
+</html>
